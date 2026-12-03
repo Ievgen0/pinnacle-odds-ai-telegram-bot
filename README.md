@@ -7,7 +7,7 @@ An automated, zero-dependency Python Telegram bot that scans sharp bookmaker lin
 
 ## Live Telegram Output
 
-![Live Telegram Demo](demo.jpg)
+![Live Telegram Demo](Screenshot_20261203-155035.jpg)
 
 ---
 
